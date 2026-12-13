@@ -5,7 +5,7 @@ A real-time notification service for IPL fans. Register, follow your favourite
 teams (or only specific fields like "captain"), and get notified the moment a
 team's data changes, plus a live match scorecard.
 
-**Live demo:** https://YOUR-APP.onrender.com
+**Live demo:** https://ipl-live-shxe.onrender.com/
 **Admin login:** `admin` / `admin123`
 
 ## Features
